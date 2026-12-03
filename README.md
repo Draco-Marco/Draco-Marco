@@ -1,6 +1,6 @@
 
 ## Mega wip 💢
-<img width="736" height="960" alt="image" src="https://github.com/user-attachments/assets/e0b97c21-1a7b-45b1-8eb4-05965eeb466c" />
+<img width="304" height="960" alt="image" src="https://github.com/user-attachments/assets/e0b97c21-1a7b-45b1-8eb4-05965eeb466c" />
 
 
 
