@@ -6,9 +6,8 @@
 
 
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=First+line+of+text;Second+line+of+text)](https://git.io/typing-svg) Do what you can do in that moment, the rest is irrelevant . 
 
-Do what you can do in that moment, the rest is irrelevant . 
 
 
 
