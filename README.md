@@ -6,7 +6,7 @@
 
 
 
-[![ ](https://readme-typing-svg.demolab.com/?lines=Do what you can do in that moment, the rest is irrelevant . )](https://git.io/typing-svg) 
+
 
 
 
